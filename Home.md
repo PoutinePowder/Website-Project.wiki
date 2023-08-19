@@ -1,4 +1,3 @@
-# Dragon Boating Website
 ## Table of Contents
 ### Homepage
 1. [Project Objective](#project-objective)
