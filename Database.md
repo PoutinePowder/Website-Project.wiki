@@ -15,7 +15,7 @@ Data that hold all information about events and teams which contains placements,
 Table Name: organization
 | Field        | Type        | Relationship | Description |
 | ------------ | ----------- | :----------: | ----------- |
-| **id**       | **int**     |              | **Unique integer that identifies a team** |
+| **id**       | **int**     |              | **Unique integer that identifies an organization** |
 | name         | varchar     |              | Name of the team |
 ***
 ### Team
@@ -41,7 +41,7 @@ Table name: team
 ### Placement
 | Field        | Type    | Relationship | Description |
 | ------------ | ------- | :----------: | ----------- |
-| **id**       | **int** |              | **Unique integer that identifies an event** |
+| **id**       | **int** |              | **Unique integer that identifies a placement** |
 | _team_id_    | _int_   | _n:m_        | _The team which is related to this placement_ |
 | _event_id_   | _int_   | _n:m_        | _The event which is related to this placement_ |
 | placement    | int     |              | Placement that the team achieved in the event |
