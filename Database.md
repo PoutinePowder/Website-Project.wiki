@@ -1,36 +1,50 @@
 ## Database
 ### Database Schema
-1. [Team](#team)
-2. [Event](#event)
-3. [Placement](#placement)
+**Team/Event Data**
+1. [Organization](#organization)
+2. [Team](#team)
+3. [Event](#event)
+4. [Placement](#placement)
 ### Reference
 1. [Table Key](#table-key)
 ***
-## Database Schema
+## Team/Event Data
+Data that hold all information about events and teams which contains placements, team contact information, event information, etc.
+***
+### Organization
+Table Name: organization
+| Field        | Type        | Relationship | Description |
+| ------------ | ----------- | :----------: | ----------- |
+| **id**       | **int**     |              | **Unique integer that identifies a team** |
+| name         | varchar     |              | Name of the team |
+***
 ### Team
-| Field        | Type        | Description |
-| ------------ | ----------- | ----------- |
-| **id**       | **int**     | **Unique integer that identifies a team** |
-| name         | varchar     | Name of the team |
-| organization | varchar     | Organization that manages the team |
-| email        | varchar     | Email which users can contact to reach the team management |
-| phone_number | varchar(10) | Phone number which users can contact to reach the team management |
-| description  | text        | Description of the team (can contain history, values, etc) |
+Table name: team
+| Field             | Type        | Relationship | Description |
+| ----------------- | ----------- | :----------: | ----------- |
+| **id**            | **int**     |              | **Unique integer that identifies a team** |
+| name              | varchar     |              | Name of the team |
+| _organization_id_ | _varchar_   | _1:m_        | _Organization that manages the team_ |
+| email             | varchar     |              | Email which users can contact to reach the team management |
+| phone_number      | varchar(10) |              | Phone number which users can contact to reach the team management |
+| description       | text        |              | Description of the team (can contain history, values, etc) |
 ***
 ### Event
-| Field        | Type    | Description |
-| ------------ | ------- | ----------- |
-| **id**       | **int** | **Unique integer that identifies an event** |
-| name         | varchar | Name of the event |
-| organization | varchar | Organization that manages the event |
+| Field             | Type      | Relationship | Description |
+| ----------------- | --------- | :----------: | ----------- |
+| **id**            | **int**   |              | **Unique integer that identifies an event** |
+| name              | varchar   |              | Name of the event |
+| _organization_id_ | _varchar_ | _n:m_        | _Organization that manages the event_ |
+| start_date        | date      |              | Date the event started |
+| end_date          | date      |              | Date the event ended |
 ***
 ### Placement
-| Field        | Type    | Description |
-| ------------ | ------- | ----------- |
-| **id**       | **int** | **Unique integer that identifies an event** |
-| _team_id_    | _int_   | _The team which is related to this placement_ |
-| _event_id_   | _int_   | _The event which is related to this placement_ |
-| placement    | int     | Placement that the team achieved in the event |
+| Field        | Type    | Relationship | Description |
+| ------------ | ------- | :----------: | ----------- |
+| **id**       | **int** |              | **Unique integer that identifies an event** |
+| _team_id_    | _int_   | _n:m_        | _The team which is related to this placement_ |
+| _event_id_   | _int_   | _n:m_        | _The event which is related to this placement_ |
+| placement    | int     |              | Placement that the team achieved in the event |
 ***
 ### Table Key
 | Symbol/Styling | Meaning     |
