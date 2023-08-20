@@ -11,7 +11,7 @@ The goal of the project is to create a website that holds information and news a
 
 This project will explore the use of: 
 * framework: bootstrap, jQuery, etc. 
-* (maybe) complex frontend frameworks: like Angular, AngularJS or React
+* (maybe) SPA frontend frameworks: like Angular, AngularJS or React
 * databases: like mySQL or MongoDB
 ***
 ## Functionalities
