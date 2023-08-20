@@ -50,4 +50,4 @@ Table name: team
 | Symbol/Styling | Meaning     |
 | :------------: | ----------- |
 | **bold**       | Primary Key |
-| _italics_      | Foreign Key/Reference |
+| _italics_      | Foreign Key/Reference: all will contain a relationship (1:1, 1:m, n:m) |
