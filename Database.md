@@ -3,8 +3,9 @@ Team/Event Data
 1. [Organization](#organization)
 2. [Team](#team)
 3. [Event](#event)
-3. [Attends](#attends)
-4. [Placement](#placement)
+4. [Attends](#attends)
+5. [Race](#race)
+6. [Placement](#placement)
 
 User Data
 1. [User](#user)
@@ -51,11 +52,20 @@ Table name: attends
 | _event_id_   | _int_   | _n:m_        | _The event which is related to this placement_ |
 | status       | boolean |              |  Did a moderator verify that the team attended the event? |
 ***
+### Race
+Table name: race
+| Field        | Type    | Relationship | Description |
+| ------------ | ------- | :----------: | ----------- |
+| **id**       | **int** |              | **Unique integer that identifies a user** |
+| _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
+| Race Type    | varchar |              | What type of race did the team participate in |
+| Division     | varchar |              | What division did the team participate in |
+***
 ### Placement
 | Field        | Type    | Relationship | Description |
 | ------------ | ------- | :----------: | ----------- |
 | **id**       | **int** |              | **Unique integer that identifies a placement** |
-| _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
+| _race_id_    | _int_   | _n:m_        | _The race in associated with this placement_ |
 | time         | time    |              | Recorded time |
 | placement    | int     |              | Placement that the team achieved in the event |
 | status       | boolean |              |  Did a moderator verify that the team got this placement in this event?|
@@ -76,7 +86,7 @@ Table name: participant
 | Field        | Type    | Relationship | Description |
 | ------------ | ------- | :----------: | ----------- |
 | **id**       | **int** |              | **Unique integer that identifies a user** |
-| _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
+| _race_id_    | _int_   | _n:m_        | _The race that this user attended_ |
 | position     | varchar |              | Position that the user was in during the race (coach, front dude, paddler)|
 | status       | boolean |              |  Did a moderator verify that this user was on the team for this event? |
 ***
