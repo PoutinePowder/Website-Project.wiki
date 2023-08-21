@@ -19,7 +19,15 @@ This project will explore the use of:
 Users using this website should be able to:
 * view information about teams
 * view news about dragon boating
+* for team organizers, manage crew
+* verify attendance and placement of user in competitions
+* sign up for a profile
+* profile for user may include medals won, races attended, teams they're in
+* view results for any dragon boat event and each individual race.
+* view upcoming events
+
 ***
 ## Page Flow
 ### Form page
 A form will be displayed at first with questions such as: What is your age? What is your experience with dragon boat? What is your preferred practice frequency? What region of Toronto are you near? Casual users will be matched with teams with more relaxed practice schedules (1 - 2 practices per week) and users looking to be more competitive will be matched to teams with a more frequent practice schedule. (3+ practices per week). The results will differ based off of the season. (Off-water season vs on-water season). The list will include all teams but will be ordered from most matched preference to least.
+
