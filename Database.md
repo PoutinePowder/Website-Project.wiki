@@ -49,6 +49,7 @@ Table name: attends
 | **id**       | **int** |              | **Unique integer that identifies a user** |
 | _team_id_    | _int_   | _n:m_        | _The team which is related to this placement_ |
 | _event_id_   | _int_   | _n:m_        | _The event which is related to this placement_ |
+| status       | int     |              |  Did a moderator verify that the team attended the event? 1=yes, 0=no |
 ***
 ### Placement
 | Field        | Type    | Relationship | Description |
@@ -56,6 +57,7 @@ Table name: attends
 | **id**       | **int** |              | **Unique integer that identifies a placement** |
 | _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
 | placement    | int     |              | Placement that the team achieved in the event |
+| status       | int     |              |  Did a moderator verify that the team got this placement in this event? 1=yes, 0=no |
 ***
 ## User Data
 ### User
@@ -75,6 +77,7 @@ Table name: participant
 | **id**       | **int** |              | **Unique integer that identifies a user** |
 | _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
 | position     | varchar |              | Position that the user was in during the race (coach, front dude, paddler)|
+| status       | int     |              |  Did a moderator verify that this user was on the team for this event? 1=yes, 0=no |
 ***
 ### Table Key
 | Symbol/Styling | Meaning     |
