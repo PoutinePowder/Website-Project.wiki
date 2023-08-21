@@ -3,7 +3,12 @@ Team/Event Data
 1. [Organization](#organization)
 2. [Team](#team)
 3. [Event](#event)
+3. [Attends](#attends)
 4. [Placement](#placement)
+
+User Data
+1. [User](#user)
+2. [Participant](#participant)
 ### References
 1. [Table Key](#table-key)
 ***
@@ -37,13 +42,39 @@ Table name: team
 | start_date        | date      |              | Date the event started |
 | end_date          | date      |              | Date the event ended |
 ***
+### Attends
+Table name: attends
+| Field        | Type    | Relationship | Description |
+| ------------ | ------- | :----------: | ----------- |
+| **id**       | **int** |              | **Unique integer that identifies a user** |
+| _team_id_    | _int_   | _n:m_        | _The team which is related to this placement_ |
+| _event_id_   | _int_   | _n:m_        | _The event which is related to this placement_ |
+***
 ### Placement
 | Field        | Type    | Relationship | Description |
 | ------------ | ------- | :----------: | ----------- |
 | **id**       | **int** |              | **Unique integer that identifies a placement** |
-| _team_id_    | _int_   | _n:m_        | _The team which is related to this placement_ |
-| _event_id_   | _int_   | _n:m_        | _The event which is related to this placement_ |
+| _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
 | placement    | int     |              | Placement that the team achieved in the event |
+***
+## User Data
+### User
+Table name: user
+| Field             | Type        | Relationship | Description |
+| ----------------- | ----------- | :----------: | ----------- |
+| **id**            | **int**     |              | **Unique integer that identifies a user** |
+| fname             | varchar     |              | First name of the user |
+| lname             | varchar     |              | Last name of the user |
+| email             | varchar     |              | Email of the user |
+| password          | varchar     |              | Account password |
+***
+### Participant
+Table name: participant
+| Field        | Type    | Relationship | Description |
+| ------------ | ------- | :----------: | ----------- |
+| **id**       | **int** |              | **Unique integer that identifies a user** |
+| _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
+| position     | varchar |              | Position that the user was in during the race (coach, front dude, paddler)|
 ***
 ### Table Key
 | Symbol/Styling | Meaning     |
