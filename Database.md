@@ -90,7 +90,7 @@ Table name: participant
 | position     | varchar |              | Position that the user was in during the race (coach, front dude, paddler)|
 | status       | boolean |              |  Did a moderator verify that this user was on the team for this event? |
 ***
-### Table Key
+## Table Key
 | Symbol/Styling | Meaning     |
 | :------------: | ----------- |
 | **bold**       | Primary Key |
