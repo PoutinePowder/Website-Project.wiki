@@ -1,5 +1,5 @@
-## Database Schema
-### Team/Event Data
+### Database Schema
+Team/Event Data
 1. [Organization](#organization)
 2. [Team](#team)
 3. [Event](#event)
