@@ -10,9 +10,6 @@
 The goal of the project is to create a website that holds information and news about casual and competitive dragon boating in Toronto.
 The website will gather receive data from users interested in doing dragon boat related activities and then it will respond with data about relevant teams.
 
-Form page
-A form will be displayed at first with questions such as: What is your age? What is your experience with dragon boat? What is your preferred practice frequency? What region of Toronto are you near? Casual users will be matched with teams with more relaxed practice schedules (1 - 2 practices per week) and users looking to be more competitive will be matched to teams with a more frequent practice schedule. (3+ practices per week). The results will differ based off of the season. (Off-water season vs on-water season). The list will include all teams but will be ordered from most matched preference to least.
-
 This project will explore the use of: 
 * framework: bootstrap, jQuery, etc. 
 * (maybe) SPA frameworks: like Angular, AngularJS or React
@@ -24,3 +21,5 @@ Users using this website should be able to:
 * view news about dragon boating
 ***
 ## Page Flow
+### Form page
+A form will be displayed at first with questions such as: What is your age? What is your experience with dragon boat? What is your preferred practice frequency? What region of Toronto are you near? Casual users will be matched with teams with more relaxed practice schedules (1 - 2 practices per week) and users looking to be more competitive will be matched to teams with a more frequent practice schedule. (3+ practices per week). The results will differ based off of the season. (Off-water season vs on-water season). The list will include all teams but will be ordered from most matched preference to least.
