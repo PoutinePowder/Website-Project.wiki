@@ -23,9 +23,9 @@ Users using this website should be able to:
 * verify attendance and placement of user in competitions
 * sign up for a profile
 * profile for user may include medals won, races attended, teams they're in
-* view results for any dragon boat event and each individual race.
-* view upcoming events
-
+* view results for any dragon boat event and each individual race
+* view upcoming events and information, teams that have registered
+* 
 ***
 ## Page Flow
 ### Form page
