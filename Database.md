@@ -1,4 +1,3 @@
-## Database
 ### Database Schema
 **Team/Event Data**
 1. [Organization](#organization)
