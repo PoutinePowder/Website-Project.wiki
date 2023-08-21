@@ -56,6 +56,7 @@ Table name: attends
 | ------------ | ------- | :----------: | ----------- |
 | **id**       | **int** |              | **Unique integer that identifies a placement** |
 | _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
+| time         | time    |              | Recorded time |
 | placement    | int     |              | Placement that the team achieved in the event |
 | status       | boolean |              |  Did a moderator verify that the team got this placement in this event?|
 ***
