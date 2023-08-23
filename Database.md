@@ -35,6 +35,7 @@ Table name: team
 | description       | text        |              | Description of the team (can contain history, values, etc) |
 ***
 ### Event
+Table name: event
 | Field             | Type      | Relationship | Description |
 | ----------------- | --------- | :----------: | ----------- |
 | **id**            | **int**   |              | **Unique integer that identifies an event** |
@@ -62,6 +63,7 @@ Table name: race
 | Division     | varchar |              | What division did the team participate in |
 ***
 ### Placement
+Table name: placement
 | Field        | Type    | Relationship | Description |
 | ------------ | ------- | :----------: | ----------- |
 | **id**       | **int** |              | **Unique integer that identifies a placement** |
