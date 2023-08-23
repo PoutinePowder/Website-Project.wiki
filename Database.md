@@ -60,7 +60,8 @@ Table name: race
 | **id**       | **int** |              | **Unique integer that identifies a user** |
 | _attend_id_  | _int_   | _n:m_        | _Selects the attendance id for the team at this event_ |
 | Race Type    | varchar |              | What type of race did the team participate in |
-| Division     | varchar |              | What division did the team participate in |
+| Division     | varchar |              | What division did the team participate in? |
+| status       | boolean |              |  Did a moderator verify that the team entered this race? |
 ***
 ### Placement
 Table name: placement
