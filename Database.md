@@ -49,8 +49,8 @@ Table name: attends
 | Field        | Type    | Relationship | Description |
 | ------------ | ------- | :----------: | ----------- |
 | **id**       | **int** |              | **Unique integer that identifies a user** |
-| _team_id_    | _int_   | _n:m_        | _The team which is related to this placement_ |
-| _event_id_   | _int_   | _n:m_        | _The event which is related to this placement_ |
+| _team_id_    | _int_   | _n:m_        | _The team which is going to this event_ |
+| _event_id_   | _int_   | _n:m_        | _The event which is the team attends_ |
 | status       | boolean |              |  Did a moderator verify that the team attended the event? |
 ***
 ### Race
