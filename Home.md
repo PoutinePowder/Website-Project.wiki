@@ -25,7 +25,7 @@ Users using this website should be able to:
 * profile for user may include medals won, races attended, teams they're in
 * view results for any dragon boat event and each individual race
 * view upcoming events and information, teams that have registered
-* 
+
 ***
 ## Page Flow
 ### Main Page
