@@ -5,6 +5,8 @@
 3. [Page Flow](#page-flow)
 ### Documentation
 1. [Database](https://github.com/PoutinePowder/Website-Project/wiki/Database)
+### Resources
+1. [XAMPP](https://github.com/PoutinePowder/Website-Project/wiki/Resources#xampp)
 ***
 ## Project Objective
 The goal of the project is to create a website that holds information and news about casual and competitive dragon boating in Toronto.
